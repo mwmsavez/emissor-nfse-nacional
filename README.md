@@ -75,7 +75,8 @@ C# · .NET 8 · WPF · XML, XSD e XMLDSIG · mTLS com certificados ICP-Brasil ·
 Em uso. 423 testes automatizados. Emissão, consulta e cancelamento autorizados no ambiente de testes
 do governo (produção restrita).
 
-Fora do escopo: MEI, regime geral e locação (item 99). Os novos tributos IBS e CBS ainda não são
+Fora do escopo: MEI, regime geral, exportação de serviço, retenção de tributos federais e locação
+(item 99). Os novos tributos IBS e CBS ainda não são
 gerados; são o próximo passo. O PDF da nota é baixado do portal do governo pelo usuário.
 
 ## Como foi feito
