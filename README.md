@@ -30,6 +30,8 @@ municípios conveniados ao Emissor Nacional. Há duas versões da mesma base:
 - Importa as empresas a partir dos certificados instalados no Windows
 - Busca nome e endereço do cliente pelo CNPJ
 - Lembra o serviço e a descrição da última nota de cada cliente
+- Inclui IBS e CBS nas notas de competência a partir de janeiro de 2027, com os códigos da tabela oficial
+- Atende serviços de obra e de eventos, com os dados que o governo exige neles
 - Confere o CEP e procura o correto pela rua quando o do cadastro não existe mais
 - Valida o XML no XSD oficial e nas regras do regime antes de enviar
 - Consulta a API antes de reenviar, para não duplicar a nota quando a conexão cai
@@ -43,8 +45,8 @@ municípios conveniados ao Emissor Nacional. Há duas versões da mesma base:
 | ![ISS retido pelo tomador](telas/iss-retido.png) | ![Resultado da validação](telas/so-validar.png) |
 | **Notas emitidas** | **Início** |
 | ![Histórico de notas](telas/notas-emitidas.png) | ![Tela inicial](telas/inicio.png) |
-
-[Tela de configurações](telas/configuracoes.png)
+| **IBS e CBS, na competência de 2027** | **Configurações** |
+| ![Campos de IBS e CBS preenchidos](telas/ibs-cbs.png) | ![Escolha do ambiente e da pasta das notas](telas/configuracoes.png) |
 
 ## Como funciona
 
@@ -72,12 +74,15 @@ C# · .NET 8 · WPF · XML, XSD e XMLDSIG · mTLS com certificados ICP-Brasil ·
 
 ## Situação
 
-Em uso. 423 testes automatizados. Emissão, consulta e cancelamento autorizados no ambiente de testes
+Em uso. 488 testes automatizados. Emissão, consulta e cancelamento autorizados no ambiente de testes
 do governo (produção restrita).
 
+A versão de 23/12/2026 já inclui IBS e CBS, com cinco notas autorizadas nesse mesmo ambiente.
+Faltam dois campos do Simples Nacional que o governo previa publicar em 24/12/2026.
+
 Fora do escopo: MEI, regime geral, exportação de serviço, retenção de tributos federais e locação
-(item 99). Os novos tributos IBS e CBS ainda não são
-gerados; são o próximo passo. O PDF da nota é baixado do portal do governo pelo usuário.
+(item 99). Obra e eventos são atendidos só na cidade da empresa. A tabela de códigos de serviço embutida é a de um município; nos outros, o código é digitado. O PDF da nota é
+baixado do portal do governo pelo usuário.
 
 ## Como foi feito
 
